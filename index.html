@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f6fb">
+  <title>Ôn thi Tin học 1 — 268 câu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Trang chủ">
+      <span class="brand-mark">T1</span>
+      <span>Ôn thi Tin học 1<small>Ngân hàng 268 câu hỏi</small></span>
+    </a>
+    <span class="top-note">Luyện tập không giới hạn</span>
+  </header>
+
+  <main class="container">
+    <section id="home-screen" class="screen">
+      <div class="hero">
+        <div class="eyebrow">BÀI THI TRẮC NGHIỆM</div>
+        <h1>Sẵn sàng kiểm tra<br><span>kiến thức Tin học 1?</span></h1>
+        <p class="intro">Mỗi lượt thi gồm 30 câu được chọn ngẫu nhiên từ ngân hàng 268 câu. Bạn có 60 phút để hoàn thành.</p>
+        <div class="stats">
+          <div><strong>268</strong><span>Câu trong ngân hàng</span></div>
+          <div><strong>30</strong><span>Câu mỗi lượt thi</span></div>
+          <div><strong>60'</strong><span>Thời gian làm bài</span></div>
+        </div>
+        <button id="start-btn" class="primary-btn">Bắt đầu lượt thi <span>→</span></button>
+        <p class="small-note">Câu hỏi được xáo trộn mỗi lần bắt đầu. Bạn có thể thi lại bao nhiêu lần tùy thích.</p>
+      </div>
+      <section class="history-panel">
+        <div class="section-heading"><div><span class="eyebrow">TIẾN ĐỘ CỦA BẠN</span><h2>Lịch sử làm bài</h2></div><button id="clear-history" class="text-btn">Xóa lịch sử</button></div>
+        <div id="history-list" class="history-list"><p class="empty">Chưa có lượt thi nào. Bắt đầu làm bài để lưu kết quả tại đây.</p></div>
+      </section>
+    </section>
+
+    <section id="exam-screen" class="screen hidden">
+      <div class="exam-head">
+        <div><div class="eyebrow">ĐANG LÀM BÀI</div><h1>Lượt thi của bạn</h1></div>
+        <div class="timer" id="timer"><span class="timer-dot"></span><span id="time-left">60:00</span></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="answered-label">Đã trả lời 0/30 câu</span><span id="progress-percent">0%</span></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </div>
+      <div class="exam-layout">
+        <section class="question-panel">
+          <div class="question-meta"><span id="question-number">CÂU 01 / 30</span><span id="source-tag">NGÂN HÀNG CÂU HỎI</span></div>
+          <h2 id="question-text"></h2>
+          <div id="options" class="options"></div>
+          <div class="question-nav">
+            <button id="prev-btn" class="secondary-btn">← Câu trước</button>
+            <span id="nav-count">1 / 30</span>
+            <button id="next-btn" class="secondary-btn">Câu tiếp →</button>
+          </div>
+        </section>
+        <aside class="question-map">
+          <h3>Danh sách câu hỏi</h3>
+          <p>Chọn số câu để di chuyển nhanh.</p>
+          <div id="question-grid" class="question-grid"></div>
+          <div class="map-legend"><span><i class="legend-done"></i>Đã chọn</span><span><i class="legend-current"></i>Đang xem</span></div>
+          <button id="submit-btn" class="submit-btn">Nộp bài thi</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <div class="result-top"><div class="eyebrow">KẾT QUẢ LƯỢT THI</div><h1>Bạn đã hoàn thành!</h1><p id="result-message"></p></div>
+      <div class="score-card">
+        <div class="score-ring" id="score-ring"><div><strong id="score-value">0</strong><span>/ 10 điểm</span></div></div>
+        <div class="score-stats">
+          <div><strong id="correct-count">0</strong><span>Câu đúng</span></div>
+          <div><strong id="wrong-count">0</strong><span>Câu sai</span></div>
+          <div><strong id="blank-count">0</strong><span>Bỏ trống</span></div>
+        </div>
+      </div>
+      <div class="result-actions"><button id="retry-btn" class="primary-btn">Thi lượt mới <span>↻</span></button><button id="review-wrong-btn" class="secondary-btn">Chỉ xem câu sai</button><button id="review-all-btn" class="secondary-btn">Xem toàn bộ đáp án</button></div>
+      <div id="review-section" class="review-section hidden"><div class="section-heading"><div><span class="eyebrow">ĐỐI CHIẾU ĐÁP ÁN</span><h2 id="review-title">Xem lại bài làm</h2></div></div><div id="review-list"></div></div>
+    </section>
+  </main>
+  <footer>Ôn thi Tin học 1 <span>•</span> Dữ liệu kết quả được lưu trên trình duyệt của thiết bị này.</footer>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
